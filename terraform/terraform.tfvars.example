@@ -1,0 +1,21 @@
+cloud_id  = "YOUR_CLOUD_ID"
+folder_id = "YOUR_FOLDER_ID"
+zone      = "ru-central1-a"
+
+network_name      = "movie-time-network"
+app_instance_name = "movie-time-app"
+app_cores         = 2
+app_memory        = 4
+app_core_fraction = 100
+
+app_port            = 8000
+load_balancer_port  = 80
+static_bucket_name  = "YOUR_UNIQUE_BUCKET_NAME"
+
+# Для нового окружения укажи ID подходящего образа.
+image_id = "YOUR_IMAGE_ID"
+
+# null — автоматически назначить адреса.
+app_private_ip          = null
+app_public_ip           = null
+load_balancer_public_ip = null

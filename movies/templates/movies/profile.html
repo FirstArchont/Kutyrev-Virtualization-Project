@@ -1,0 +1,49 @@
+{% extends 'movies/layout.html' %}
+
+{% block title %}My Profile{% endblock %}
+
+{% block body %}
+
+<div class="profileWrapper">
+
+<div class="rightForm">
+        <h2>My Profile</h2>
+
+{% if messages %}
+            {% for message in messages %}
+                <div id="message" style="color: white; z-index: 2; position: relative;">{{ message }}</div>
+            {% endfor %}
+        {% endif %}
+
+<form action="{% url 'profile' %}" method="POST">
+            {% csrf_token %}
+            <div class="inputBox">
+                <input type="text" name="username" autocomplete="off" required value="{{ request.user.username }}">
+                <label>Username</label>
+            </div>
+
+<div class="inputBox">
+                <input type="email" name="email" autocomplete="off" required value="{{ request.user.email }}">
+                <label>Email</label>
+            </div>
+
+<div class="inputBox">
+                <select name="city" id="citySelect">
+                    <option value="" selected disabled>Select a City</option>
+                    {% for city in cities %}
+                        <option value="{{ city.name }}" {% if city.name == request.user.city.name %}selected{% endif %}>{{ city.name }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+<div class="profileButtons">
+                <input type="submit" name="" value="Save Changes">
+            </div>
+        </form>
+        <a class="profileButton" href="{% url 'logout' %}">Logout</a>
+
+    </div>
+
+</div>
+
+{% endblock %}

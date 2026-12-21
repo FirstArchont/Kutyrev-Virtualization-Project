@@ -1,0 +1,7 @@
+Django
+gunicorn
+Pillow
+dj-database-url
+whitenoise[brotli]
+psycopg2-binary
+redis

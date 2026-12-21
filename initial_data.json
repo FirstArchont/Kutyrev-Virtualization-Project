@@ -1,0 +1,204 @@
+[
+{
+  "model": "movies.city",
+  "pk": 1,
+  "fields": {
+    "name": "Ekaterinburg"
+  }
+},
+{
+  "model": "movies.city",
+  "pk": 2,
+  "fields": {
+    "name": "Denver"
+  }
+},
+{
+  "model": "movies.city",
+  "pk": 10,
+  "fields": {
+    "name": "TestCity"
+  }
+},
+{
+  "model": "movies.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$600000$kLq0GwTVdEJv8k8xc6orog$4zZpf01HWADOvfeToMiTLdnT4vIFjkhZV4m2gt3w9kU=",
+    "last_login": "2026-09-13T09:32:36.937Z",
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-09-09T04:06:18Z",
+    "city": 1,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "movies.user",
+  "pk": 2,
+  "fields": {
+    "password": "pbkdf2_sha256$600000$smCS2kqbbQlZ9K5gG7ydcx$ZpDNiTlbdpSlyImOaIGilaIiSeWBXu43WoTqX2t4t3I=",
+    "last_login": "2026-09-09T15:17:29.247Z",
+    "is_superuser": false,
+    "username": "Ivan",
+    "first_name": "",
+    "last_name": "",
+    "email": "2@mail.ru",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-09-09T04:31:15.304Z",
+    "city": 1,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "movies.user",
+  "pk": 11,
+  "fields": {
+    "password": "pbkdf2_sha256$600000$lBPOK4aWTdHTkxeR4J25kj$LiCreCrcYZpaMVxGEG0Xjun/PzLVQsDy+Mgp3tII708=",
+    "last_login": "2026-09-09T18:17:14.955Z",
+    "is_superuser": false,
+    "username": "holdtest",
+    "first_name": "",
+    "last_name": "",
+    "email": "x@x.ru",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-09-09T18:17:14.650Z",
+    "city": 1,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "movies.user",
+  "pk": 12,
+  "fields": {
+    "password": "pbkdf2_sha256$600000$JfHEqJsTgFerj7Ce3SDzTQ$uxkUIilGNN40AeVJIus0RcMaJdBgPTh8HCKBBnM9IgE=",
+    "last_login": "2026-09-13T09:31:14.960Z",
+    "is_superuser": false,
+    "username": "testuser1",
+    "first_name": "",
+    "last_name": "",
+    "email": "t@t.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-09-13T09:31:14.705Z",
+    "city": 10,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 1,
+  "fields": {
+    "name": "My Name is Nobody (1973)",
+    "poster": "posters/My_Name_is_Nobody.png",
+    "about": "A young, easy-going gunman worships and competes with a famed gunfighter, insisting that he must face down a gang of 150 outlaws before he can retire."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 2,
+  "fields": {
+    "name": "Face to Face (1967)",
+    "poster": "posters/Face_to_Face.jpg",
+    "about": "A history professor has a chance meeting with an infamous outlaw and eventually assumes leadership of his gang."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 3,
+  "fields": {
+    "name": "Destry Rides Again (1939)",
+    "poster": "posters/Destry_Rides_Again.png",
+    "about": "Deputy sheriff Destry tames the town of Bottle Neck, including saloon singer Frenchy."
+  }
+},
+{
+  "model": "movies.show",
+  "pk": 2,
+  "fields": {
+    "movie": 1,
+    "city": 1,
+    "theatre_name": "CinemaTheatre",
+    "hall_name": "Hall 4",
+    "hall_type": "IMAX",
+    "seats": "{\"A\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"B\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"C\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"D\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"E\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"F\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"G\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}}",
+    "date": "2026-09-15",
+    "time": "18:00:00",
+    "rate": 250
+  }
+},
+{
+  "model": "movies.show",
+  "pk": 4,
+  "fields": {
+    "movie": 2,
+    "city": 1,
+    "theatre_name": "CinemaTheatre",
+    "hall_name": "Hall 1",
+    "hall_type": "2D",
+    "seats": "{\"A\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"B\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"C\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"D\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"E\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"F\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"G\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}}",
+    "date": "2026-09-15",
+    "time": "09:00:00",
+    "rate": 10
+  }
+},
+{
+  "model": "movies.show",
+  "pk": 14,
+  "fields": {
+    "movie": 2,
+    "city": 1,
+    "theatre_name": "CinemaTheatre",
+    "hall_name": "Hall 4",
+    "hall_type": "2D",
+    "seats": "{\"A\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"B\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"C\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"D\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Occupied\", \"5\": \"Occupied\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"E\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"F\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"G\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}}",
+    "date": "2026-09-09",
+    "time": "09:00:00",
+    "rate": 35
+  }
+},
+{
+  "model": "movies.show",
+  "pk": 15,
+  "fields": {
+    "movie": 2,
+    "city": 1,
+    "theatre_name": "New Cinema",
+    "hall_name": "Hall 2",
+    "hall_type": "IMAX",
+    "seats": "{\"A\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"B\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"C\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"D\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"E\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"F\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}, \"G\": {\"1\": \"Vacant\", \"2\": \"Vacant\", \"3\": \"Vacant\", \"4\": \"Vacant\", \"5\": \"Vacant\", \"6\": \"Vacant\", \"7\": \"Vacant\", \"8\": \"Vacant\"}}",
+    "date": "2026-09-13",
+    "time": "15:00:00",
+    "rate": 45
+  }
+},
+{
+  "model": "movies.ticket",
+  "pk": 17,
+  "fields": {
+    "user": 1,
+    "seat": "{\"seatList\": [\"A1\"]}",
+    "show": 2
+  }
+},
+{
+  "model": "movies.ticket",
+  "pk": 18,
+  "fields": {
+    "user": 1,
+    "seat": "{\"seatList\": [\"D4\", \"D5\"]}",
+    "show": 14
+  }
+}
+]

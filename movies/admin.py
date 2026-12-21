@@ -1,0 +1,8 @@
+from django.contrib import admin
+from .models import User, City, Movie, Show, Ticket
+
+admin.site.register(User)
+admin.site.register(City)
+admin.site.register(Movie)
+admin.site.register(Show)
+admin.site.register(Ticket)
