@@ -32,7 +32,7 @@ resource "yandex_compute_instance" "app" {
   name                      = var.app_instance_name
   network_acceleration_type = "standard"
   platform_id               = "standard-v3"
-  service_account_id        = null
+  service_account_id        = "aje3dfeo5l4k4lov3p5q"
   zone                      = "ru-central1-a"
   boot_disk {
     auto_delete = true

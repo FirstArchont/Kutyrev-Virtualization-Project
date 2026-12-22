@@ -109,6 +109,15 @@ resource "yandex_vpc_security_group" "app" {
     v4_cidr_blocks    = ["0.0.0.0/0"]
     v6_cidr_blocks    = []
   }
+  egress {
+    description    = "YDB-outbound"
+    from_port      = -1
+    port           = 2135
+    protocol       = "TCP"
+    to_port        = -1
+    v4_cidr_blocks = ["0.0.0.0/0"]
+    v6_cidr_blocks = []
+  }
   ingress {
     description       = null
     from_port         = -1
