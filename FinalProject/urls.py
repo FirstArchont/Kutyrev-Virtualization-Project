@@ -10,7 +10,12 @@ def health(request):
     return JsonResponse({"status": "ok"})
 
 
+def test_500(request):
+    return JsonResponse({"error": "Test HTTP 500"}, status=500)
+
+
 urlpatterns = [
+    path('test-500/', test_500),
     path('health', health),
     path('media/<path:path>', serve, {'document_root': settings.MEDIA_ROOT}),
     path('admin/', admin.site.urls),

@@ -6,7 +6,6 @@ ENV PYTHONUNBUFFERED=1
 
 WORKDIR /app
 
-RUN apk add --no-cache build-base postgresql-dev
 
 COPY requirements.txt .
 
